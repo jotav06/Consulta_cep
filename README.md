@@ -1,0 +1,1 @@
+O código consulta_cep.py solicita ao usuário um cep, e a partir disso, faz uma consulta pelo site ViaCep e retorna o endereço completo. Após isso, salva os dados em um arquivo JSON e tambem em um banco de dados MySQL.
